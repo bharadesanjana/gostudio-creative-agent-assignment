@@ -14,7 +14,7 @@ A creator preparing a campaign may know the mood they want before they know the 
 
 A loopback server isolates the SDK and credentials. A small browser module uses native forms and media playback. A single HTTP request waits for each SDK call, which reduces state management but leaves long jobs vulnerable to timeouts. A lost acknowledgement can be retried with the same command key while the page remains open. Reloading loses that protection. Closing a tab cannot guarantee that billing stops.
 
-## What comes next?
+## V2 in priority order
 
 1. **Protect work and spend.** Save accepted response IDs and command keys per authenticated user. Restore interrupted sessions, show current server state and offer cancellation. Add budget limits before opening access to a team.
 2. **Validate the conversation.** Exercise real question, approval and partial-failure fixtures with permission. Test keyboard and mobile flows, then add streamed snapshots for longer jobs.
