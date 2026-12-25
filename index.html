@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GoStudio · Creative chat</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
+<body><header><strong><i></i>GoStudio</strong><button id="reset">＋ New chat</button></header>
+<main>
+<section id="intro"><small>✳ &nbsp; CREATIVE AGENT</small>
+<h1>What will you create?</h1><p>Describe an idea for an image or video, or try a starting point.</p>
+<div class="cards">
+<button data-prompt="Create a widescreen travel poster of layered red dunes at sunset, with a huge pale sun and fine film grain."><span class="sun">Image</span>Desert dusk ↗</button>
+<button data-prompt="Make a short looping video of a liquid chrome sphere spinning slowly against a lilac backdrop with sweeping studio reflections."><span class="orb">▷ Video</span>Liquid orbit ↗</button>
+<button data-prompt="Generate an architectural photograph of a mint concrete arch framing a dark green courtyard, with long diagonal afternoon shadows."><span class="arch">Image</span>Quiet spaces ↗</button>
+</div></section>
+<div id="thread" role="log" aria-label="Creative conversation"></div>
+<div id="state" role="status"></div>
+<div id="actions"></div>
+<footer><form id="compose"><textarea aria-label="Message GoStudio" maxlength="4000" rows="2" placeholder="Describe what you want to make…"></textarea>
+<button aria-label="Send message" disabled>↑</button></form>
+<aside>Powered by fal Agent · Generation may incur charges</aside></footer>
+</main></body></html>
