@@ -1,4 +1,4 @@
-*{box-sizing:border-box}
+﻿*{box-sizing:border-box}
 body{margin:0;background:#f8f7f3;color:#21231f;font:16px/1.5 Arial,sans-serif}
 button,textarea,input{font:inherit;color:inherit}
 button{background:white;border:1px solid #deded7;border-radius:30px;cursor:pointer;padding:9px 17px;font-size:14px;font-weight:600}
@@ -36,3 +36,16 @@ a{color:#504399}
 #actions button{margin:8px 5px 8px 0}
 input[type=text]{width:100%;padding:10px}
 @media(max-width:570px){.cards{grid-template-columns:1fr;gap:7px;margin-top:20px}.cards button{display:flex;align-items:center;padding:5px}.cards span{width:32%;height:66px;margin:0 8px 0 0}section{padding:24px 0 0}header{padding:12px 4%}}
+.warning{color:#983312;font-weight:600;margin:8px 0}
+#actions form,article{max-width:100%;box-sizing:border-box}
+fieldset{min-width:0;border:1px solid #cbc9bf;border-radius:12px;margin:14px 0;padding:12px}
+legend{font-weight:bold;max-width:100%}
+label{padding:8px;border-radius:8px;background:#f8f7f3;cursor:pointer}
+label span{color:#555650}
+input[type=radio],input[type=checkbox]{accent-color:#96300e;width:18px;height:18px;vertical-align:middle}
+input[type=text]{display:block;border:1px solid #767670;border-radius:8px;margin-top:6px}
+button{min-height:44px}
+textarea{max-height:28vh}
+html{scroll-padding-bottom:180px}
+@media(max-height:540px){footer{position:static}html{scroll-padding-bottom:16px}}
+@media(prefers-reduced-motion:reduce){.cards button{transition:none}button:hover:enabled{transform:none}}

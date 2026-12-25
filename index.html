@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GoStudio · Creative chat</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
 <body><header><strong><i></i>GoStudio</strong><button id="reset">＋ New chat</button></header>
@@ -13,7 +13,7 @@
 <div id="thread" role="log" aria-label="Creative conversation"></div>
 <div id="state" role="status"></div>
 <div id="actions"></div>
-<footer><form id="compose"><textarea aria-label="Message GoStudio" maxlength="4000" rows="2" placeholder="Describe what you want to make…"></textarea>
+<footer><form id="compose"><textarea aria-label="Message GoStudio" aria-describedby="help" maxlength="4000" rows="2" placeholder="Describe what you want to make…"></textarea>
 <button aria-label="Send message" disabled>↑</button></form>
-<aside>Powered by fal Agent · Generation may incur charges</aside></footer>
+<aside id="help">Use ↑ to send · Shift+Enter for a new line · Generation may incur charges</aside></footer>
 </main></body></html>

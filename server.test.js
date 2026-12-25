@@ -1,4 +1,4 @@
-import test from 'node:test'
+﻿import test from 'node:test'
 import assert from 'node:assert/strict'
 import {execute,snapshot} from './server.js'
 
@@ -12,12 +12,12 @@ test('run takes input and conversation, with replay key in options',async()=>{
   assert.equal((await execute(agent,{input:'goal',key:'k',conversation:'c'})).conversation,'c')
 })
 test('pause and resume the original response',async()=>{
-  const pending={id:'request',prompt:{questions:[{id:'q',allow_text:true}]}}
+  const pending={id:'request',kind:'clarification',status:'pending',prompt:'Choose',questions:[{id:'q',text:'Color?',multiple:false,options:[],allow_text:true}]}
   const paused={...done,status:'in_progress',fal:{phase:'waiting_for_input'},pending_inputs:[pending]}
   assert.deepEqual(snapshot(paused).pending,pending)
   const calls=[]
   const agent={responses:{
-    answer:async(id,a,o)=>calls.push([id,a,o.idempotencyKey]),
+    answer:async(id,a,o)=>{calls.push([id,a,o.idempotencyKey]);return done},
     wait:async id=>{calls.push(id);return done}
   }}
   const answer={input_request_id:'request',answer:{kind:'answers',answers:[{question_id:'q',text:'blue',selected_option_ids:[]}]}}
